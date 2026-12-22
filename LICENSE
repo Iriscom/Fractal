@@ -1,0 +1,841 @@
+================================================================================
+PROPRIETARY END-USER LICENSE AGREEMENT
+(CLOSED-SOURCE LICENSE WITH STRICT PROHIBITION ON REVERSE ENGINEERING,
+CODE ACCESS, MODIFICATION, AND REDISTRIBUTION)
+================================================================================
+
+SPDX-License-Identifier: LicenseRef-Proprietary-NoRE-AllRightsReserved
+Product (Modification): Fractal, version 0.-.-
+Base Game: Minecraft (rights holder: [BASE_GAME_PUBLISHER_NAME])
+Licensor (Rights Holder): [LICENSOR_FULL_NAME / LEGAL_ENTITY_NAME]
+Official Legal Notice Contact: [LEGAL_EMAIL / MAILING_ADDRESS]
+Authorized Distribution Source: [OFFICIAL_URL / STORE_PAGE / LAUNCHER]
+Effective Date of This Revision: [DATE]
+Text and Data Mining / AI Opt-Out Status: FULLY RESERVED (PROHIBITED)
+(TDM-Reservation: 1 pursuant to Article 4(3) of Directive (EU) 2019/790 and
+Article 53(1)(c) of Regulation (EU) 2024/1689)
+
+--------------------------------------------------------------------------------
+PREAMBLE AND MANDATORY ACCEPTANCE (CONDITION PRECEDENT TO ACCESS)
+--------------------------------------------------------------------------------
+
+This Proprietary End-User License Agreement (this "Agreement" or "License") is
+a legally binding adhesion contract entered into between Licensor and any
+natural person, legal entity, sole proprietor, unincorporated group, automated
+system, or organization ("User" or "Licensee") that obtains, downloads, unpacks
+(solely in the ordinary automatic operation of the Base Game), stores, installs,
+loads into memory, executes, or otherwise accesses or uses the Product.
+
+IMPORTANT: READ THIS AGREEMENT CAREFULLY BEFORE TAKING ANY ACTION WITH RESPECT
+TO THE PRODUCT.
+
+1. By taking any of the following actions: (i) checking an acceptance box
+(clickwrap), clicking "Accept," "I Agree," "Install," "Download," or any
+equivalent control; (ii) downloading, copying, storing on any computing device,
+installing, attaching to the Base Game, or launching the Product (including any
+update, patch, hotfix, add-on, or fragment thereof); or (iii) directing or
+authorizing any third party or automated tool to perform any such act on User's
+behalf, User unconditionally, fully, and without reservation accepts and agrees
+to be bound by all terms of this Agreement, represents that User possesses full
+legal capacity (or valid parental/guardian consent, where applicable), and
+covenants to strictly comply with every restriction herein.
+
+2. If User does not agree to every single term of this Agreement, User is NOT
+authorized to obtain, retain, open, inspect, install, execute, or otherwise use
+the Product (and acquires NO status as a "lawful user" or "lawful acquirer" of a
+copy of a computer program for purposes of any statutory exception), and must
+immediately abort any download and permanently delete all copies, caches, and
+temporary files of the Product in User's possession or control.
+
+3. THE PRODUCT IS LICENSED, NOT SOLD. Nothing in this Agreement shall be
+construed as transferring title or ownership to any physical or digital copy of
+the Product, assigning any exclusive intellectual property right, or triggering
+the doctrine of exhaustion or the first-sale doctrine in any jurisdiction.
+
+4. Strict compliance with Sections 4, 5, 6, 7, and 8 is both a condition
+precedent and a condition subsequent to the License granted herein. Any act
+exceeding the narrowly defined scope of Section 3 automatically terminates this
+License and simultaneously constitutes an independent breach of (i) this
+Agreement, (ii) exclusive copyright, related rights, database rights, and sui
+generis rights, (iii) trade secret and undisclosed information protections, and
+(iv) statutory prohibitions governing circumvention of Technological Protection
+Measures (TPM) and tampering with Rights Management Information (RMI/CMI).
+
+--------------------------------------------------------------------------------
+SECTION 1. DEFINITIONS AND RULES OF CONSTRUCTION
+--------------------------------------------------------------------------------
+
+For purposes of this Agreement, capitalized terms shall have the following strict
+meanings, regardless of singular/plural form or grammatical inflection:
+
+1.1. "Affiliates" means any person or entity that directly or indirectly
+controls, is controlled by, or is under common control with User, together with
+all employees, contractors, subcontractors, freelancers, agents, consultants,
+representatives, testers, collaborators, server administrators, bot operators, and
+other third parties acting at the direction, on behalf, for the benefit, with the
+knowledge, or with the assistance of User.
+
+1.2. "Authorized Source" means exclusively the website, distribution repository,
+digital storefront, or launcher identified in the header of this Agreement or
+subsequently designated in writing by Licensor as an authorized channel for
+obtaining an unmodified copy of the Product.
+
+1.3. "Base Game" means the original software product (video game, game engine,
+client/server environment) identified in the header of this Agreement, together
+with its official libraries, SDKs, and loaders, solely for ordinary interoperable
+execution within which the Product was created.
+
+1.4. "Confidential Components" and "Trade Secrets" mean all non-public, not
+generally known, and not readily ascertainable information, structures, data,
+and technical solutions embodied in or derivable from the internal construction
+of the Product, including without limitation: source code and all equivalents
+thereof, bytecode, object code, machine code, pseudocode, intermediate
+representations (IR/AST/CFG/DFG), symbol tables, algorithms, mathematical
+models, formulas, heuristics, state logic, architectural designs, internal APIs,
+undocumented entry points and method signatures, serialization/packing/
+compression/encryption formats and schemas, communication protocols,
+configuration and database structures, optimization techniques, shader code
+(including compiled blobs), asset parameters and procedural graphs, telemetry
+schemas, cryptographic keys, salts, integrity markers, protection and
+obfuscation mechanisms, and actual or suspected vulnerabilities of the Product.
+All such items constitute protectable trade secrets, know-how, and undisclosed
+information within the meaning of Article 39 of the TRIPS Agreement, Directive
+(EU) 2016/943, the U.S. Defend Trade Secrets Act (18 U.S.C. § 1836 et seq.), and
+equivalent laws of any applicable jurisdiction, in respect of which Licensor
+maintains reasonable and proportionate legal and technical safeguards.
+
+1.5. "Derivative or Functionally Equivalent Work" means any program,
+modification, script, patch, plugin, add-on, compatibility bridge, port, backport,
+remake, rebuild, translation, localization pack, resource pack, modpack,
+document, specification, or data model that directly or indirectly incorporates
+any fragment of the Product, is based upon it, adapts, imitates, or reproduces
+its expressive, structural, or functional elements, or is developed using any
+information, knowledge, observation, offset, signature, or artifact derived from
+a Prohibited Act (including any purported "clean-room" reimplementation where any
+participant had direct or indirect access to results of a Prohibited Act).
+
+1.6. "Permitted Use" means strictly and exclusively the limited acts expressly
+authorized in Section 3.1, and nothing beyond them.
+
+1.7. "Product" (or "Modification") means the software modification identified in
+the header of this Agreement as a whole and any component, layer, or fragment
+thereof, including all past, current, and future versions, releases, prereleases
+(alpha/beta/RC), patches, hotfixes, updates, auxiliary libraries, executable and
+interpreted files (regardless of extension, including .jar, .class, .dll, .so,
+.dylib, .exe, .pyd, .wasm, .lua, .luac, .js, .pak, .zip, .asar, .bundle, .bsa,
+.esp, .esm, .ba2, .vpk, .mpq, .wad, .dat, .bin, .cfg, .json, .xml, .toml, .yaml,
+and any other standard or proprietary format), compiled and intermediate code,
+scripts, shaders, models, meshes, rigs, animations, textures, sprites,
+materials, audiovisual elements, sounds, music, text, localization tables,
+databases, configuration schemas, interfaces, graphics, documentation, metadata,
+and Confidential Components. "Product" also includes any backup, temporary,
+cached, runtime-extracted, or altered copies of the foregoing.
+
+1.8. "Prohibited Acts" means all acts and omissions (including attempts,
+preparations, inducement, aiding, abetting, conspiracy, or automated execution)
+prohibited by Sections 4, 5, 6, 7, and 8 of this Agreement.
+
+1.9. "Prohibited Tools" means any hardware, software, cloud-based, hybrid, or
+artificial-intelligence tool designed, configured, adapted, or actually used to
+perform any Prohibited Act, including without limitation: decompilers,
+disassemblers, deobfuscators, archive unpackers, RAM/VRAM/shader/packet dumpers,
+debuggers, profilers accessing internal structures, bytecode and IR inspectors
+(IL/CIL/JVM/DEX/LLVM/WASM/LuaJIT/Python), hex editors, binary analyzers,
+symbolic execution engines, dynamic instrumentation and hooking/injection/
+weaving/mixin/tracing frameworks, graphics pipeline and API interceptors,
+fuzzers, signature scanners, neural decompilers, automated scrapers, AI agents
+or large language/multimodal models, and scripts intended to strip, spoof, or
+bypass TPMs.
+
+1.10. "Reverse Engineering" means any direct or indirect process, method,
+operation, or sequence of actions (manual, semi-automated, automated, or
+AI-assisted) intended to inspect, view, extract, read, recover, decrypt,
+deobfuscate, analyze, map, reconstruct, model, or reproduce the code, structure,
+logic, architecture, data, assets, protection mechanisms, or internal operation
+of the Product or any fragment thereof, including without limitation:
+  (a) static analysis of files, archives, packages, containers, headers,
+  manifests, metadata, import/export tables, string literals, resources, and
+  binary images;
+  (b) dynamic analysis, execution tracing, profiling, stack/heap/register
+  inspection, single-stepping, breakpoints, fuzzing, symbolic or concolic
+  execution, and taint analysis;
+  (c) disassembly, decompilation, reverse translation, reconstruction of
+  abstract syntax trees (AST), control-flow graphs (CFG), call graphs, types,
+  signatures, identifiers, or dependencies;
+  (d) unpacking, decompression, decryption, extraction of nested containers, and
+  dumping of system memory (RAM), video memory (VRAM), page/swap files, caches,
+  compiled shaders, textures, meshes, rigs, animations, audio banks, or crash
+  dumps;
+  (e) interception, sniffing, capture, modification, or logging of network
+  traffic, IPC messages, system calls (syscalls), graphics calls (DirectX,
+  Vulkan, OpenGL, Metal), Base Game API calls, or virtual-machine calls made by
+  or targeting the Product;
+  (f) binary diffing between versions of the Product, entropy analysis,
+  cryptanalysis, side-channel analysis, and black-box or grey-box behavioral
+  probing outside ordinary gameplay interaction; and
+  (g) deriving, cloning, or inferring algorithms, balance parameters, procedural
+  generation logic, data layouts, or assets from any act listed above.
+
+1.11. "Rights Management Information" ("RMI" or "CMI") means any information in
+textual, binary, metadata, steganographic, cryptographic, or other electronic
+form (within the meaning of Article 12 of the WIPO Copyright Treaty (WCT),
+Article 7 of Directive 2001/29/EC, 17 U.S.C. § 1202, and equivalent applicable
+laws worldwide) that identifies the Product, Licensor, authors, license terms,
+checksums, build hashes, serial numbers, digital signatures, unique distribution
+tags, invisible forensic watermarks, channel identifiers, or canary strings/traps,
+together with any numbers or codes representing such information, whether
+embedded in visible files, headers, bytecode, assets, textures, audio streams,
+shaders, or binary structures.
+
+1.12. "Technological Protection Measures" ("TPM") means any technology,
+software component, algorithm, cryptographic mechanism, device, or combination
+thereof that, in the normal course of its operation, is designed to prevent,
+deter, restrict, detect, or counter unauthorized access to the Product,
+inspection of its internal contents, copying, extraction, modification, or any
+other act not authorized by Licensor (within the meaning of Article 11 WCT,
+Article 6 of Directive 2001/29/EC, Article 7 of Directive 2009/24/EC, 17 U.S.C.
+§ 1201, and equivalent applicable laws worldwide). TPMs include, without
+limitation: code and identifier obfuscation, asset and string encryption,
+packers/protectors, instruction virtualization, anti-debug, anti-dump,
+anti-tamper, integrity and checksum validation, digital signatures, license key
+or token verification, host/server authentication, hardware or session binding,
+honeypots/canary traps, and archive/container access controls.
+
+1.13. "Text and Data Mining" ("TDM") means any automated or semi-automated
+analytical technique aimed at analyzing code, text, binary data, images, audio,
+video, structures, dependencies, or behavior in digital form in order to
+generate information, patterns, trends, correlations, weights, embeddings,
+tokens, features, or training representations (including machine learning, deep
+learning, fine-tuning, LoRA/adapters, distillation, RAG indexing, training of
+code/image/3D/audio generative models, and dataset assembly).
+
+1.14. Rules of Construction. The words "including," "includes," "in particular,"
+and "without limitation" are illustrative and non-exhaustive. Section headings
+are for convenience only and shall not affect interpretation. Any ambiguity as
+to the scope of granted rights or prohibited conduct shall be strictly construed
+in favor of MAXIMUM RESERVATION OF LICENSOR'S RIGHTS and the narrowest scope of
+rights granted to Licensee.
+
+--------------------------------------------------------------------------------
+SECTION 2. INTELLECTUAL PROPERTY OWNERSHIP, BASE GAME CARVE-OUT, AND RESERVATION
+OF RIGHTS
+--------------------------------------------------------------------------------
+
+2.1. Exclusive Ownership of Licensor. All copyrights (including economic rights
+and, to the extent held by authors and non-assignable, moral rights, covering
+computer programs, audiovisual, graphical, literary, and musical works,
+databases, and compilations), related/neighboring rights, database sui generis
+rights, any statutory or sui generis rights in non-original, procedurally
+generated, or computer-generated elements where recognized under applicable law,
+design rights, trademarks, service marks, trade dress, Trade Secrets, and
+know-how in and to the Product and its Confidential Components throughout the
+world and for the maximum term of protection permitted by international treaties
+and applicable law (including the Berne Convention, WCT, TRIPS, and all
+renewals/extensions) are and remain the exclusive property of Licensor and/or
+its licensors.
+
+2.2. No Transfer of Title; No Implied Rights. The Product is supplied solely on
+a strictly limited, temporary, revocable license basis. Nothing in this
+Agreement grants Licensee any ownership interest, title, patent license,
+trademark license, or other right except the narrow permission expressly stated
+in Section 3.1. No implied license, estoppel, silence, modding-community custom,
+or course of dealing shall expand Licensee's rights.
+
+2.3. Base Game Carve-Out and Third-Party Rights. The Product is an independent
+creation solely with respect to Licensor's original contributions and is designed
+strictly to operate alongside the Base Game. Licensor CLAIMS NO OWNERSHIP OR
+RIGHTS in the Base Game, its source code, assets, engine, trademarks, or
+intellectual property belonging to the Base Game publisher; all rights in the
+Base Game remain solely with its lawful rights holder. This Agreement does not
+grant any right to access or use the Base Game — Licensee must independently and
+lawfully obtain/license the Base Game and comply with its applicable EULA, Terms
+of Service, and modding policies. If any specific provision of this Agreement
+directly and irreconcilably conflicts with a mandatory requirement of the Base
+Game publisher's valid EULA or modding policy, that provision shall apply to the
+maximum extent permitted without infringing the Base Game publisher's rights,
+while every remaining restriction in this Agreement — including prohibitions on
+Reverse Engineering, code inspection, and misappropriation of Licensor's
+original intellectual property — shall remain in full force and effect.
+
+2.4. No Registration or Challenge. To the maximum extent permitted by applicable
+mandatory law, Licensee shall not register or attempt to register (directly or
+through Affiliates) any copyright, trademark, domain name, patent, design, or
+package identifier identical or confusingly similar to the Product, its name, or
+its elements, nor contest the validity or ownership of Licensor's rights.
+
+--------------------------------------------------------------------------------
+SECTION 3. GRANT OF STRICTLY LIMITED LICENSE
+--------------------------------------------------------------------------------
+
+3.1. Exhaustive Permitted Acts. Subject to Licensee's continuous, complete, and
+unconditional compliance with all terms of this Agreement (and payment of any
+applicable fee if offered for a charge in compliance with Base Game rules),
+Licensor grants Licensee a non-exclusive, non-transferable, non-sublicensable,
+non-assignable, revocable, personal, non-commercial, conditional license solely
+to:
+  (a) download a single unmodified official copy of the Product from an
+  Authorized Source;
+  (b) store that single unmodified copy on one personal computing device owned
+  or directly and lawfully controlled by Licensee (plus standard automatic
+  operating-system backups that do not permit separate file access, unpacking,
+  or transfer to any third party); and
+  (c) install and execute the Product STRICTLY AS AN OPAQUE, COMPILED "BLACK
+  BOX" in unmodified form integrated with a lawfully owned copy of the Base Game
+  exclusively for personal, non-commercial gameplay.
+
+3.2. All Rights Reserved. Every right, mode of exploitation, capability, or act
+not expressly and unambiguously authorized in Section 3.1 is FULLY RESERVED BY
+LICENSOR AND STRICTLY PROHIBITED ("All Rights Reserved"). Licensee has NO right
+to access, view, or possess source code, internal architecture, uncompiled
+assets, or non-public layers of the Product.
+
+3.3. No Obligation to Update or Support. Licensor has no obligation to provide
+updates, bug fixes, compatibility patches for future Base Game versions, or
+technical support. Any update voluntarily released by Licensor automatically
+forms part of the Product and is governed by this Agreement (unless accompanied
+by a revised license edition).
+
+--------------------------------------------------------------------------------
+SECTION 4. ABSOLUTE PROHIBITION ON REVERSE ENGINEERING, CODE INSPECTION,
+ANALYSIS, AND TAMPERING
+--------------------------------------------------------------------------------
+
+Neither Licensee, nor any Affiliate, nor any third party acting directly or
+indirectly at Licensee's direction, request, benefit, or encouragement may —
+directly or indirectly, in whole or in part, once or repeatedly, for personal,
+educational, academic, research, non-commercial, commercial, or any other
+purpose — perform, attempt, or prepare to perform any of the following acts:
+
+4.1. Absolute Ban on Viewing, Opening, Inspecting, and Extracting ("Touch
+Nothing"). Licensee shall NOT open, view, read, browse, unpack, index, mount,
+parse, extract, copy, export, or render into human-readable or machine-readable
+form any file, archive, package, container, folder, script, binary module,
+configuration file, string table, metadata block, bytecode, resource, shader,
+texture, 3D model, skeletal rig, animation, audio asset, or other element
+comprising the Product — including opening archives or packages using standard
+archive utilities, resource viewers, text editors, IDEs, or hex editors (sole
+exception: invisible automatic runtime reading performed strictly by the Base
+Game itself during ordinary gameplay execution).
+
+4.2. Absolute Ban on Static Analysis and Decompilation. Licensee shall NOT
+decompile, disassemble, reverse-translate, decompile intermediate languages or
+bytecode (including JVM/.class/.jar, .NET/CIL/IL, Python bytecode, Lua/LuaJIT
+bytecode, JavaScript/TypeScript bundles and source maps, WebAssembly, SPIR-V,
+HLSL/GLSL/DXBC/DXIL/MSL, LLVM IR, DEX/Smali, and proprietary scripting VMs),
+reconstruct source code, pseudocode, classes, methods, interfaces, ASTs, CFGs,
+call graphs, types, data layouts, constants, string tables, or symbol tables, or
+run any static analyzer, reflector, or Prohibited Tool against the Product.
+
+4.3. Absolute Ban on Dynamic Analysis, Debugging, Injection, and Dumping.
+Licensee shall NOT:
+  (a) attach to the Base Game process (while the Product is loaded) or to the
+  Product itself any debugger, profiler, thread/memory/registry inspector,
+  virtual-machine agent (including Java Agents, JVMTI, CLR Profiling API,
+  Python/Lua debug hooks), syscall tracer, or graphics/audio frame interceptor
+  (frame/shader/geometry capture);
+  (b) read, write, scan, freeze, patch, or dump system memory (RAM), video
+  memory (VRAM), JIT caches, page/swap files, virtual address spaces, or crash
+  dumps to locate, extract, or inspect any structures, instructions, strings,
+  keys, shaders, or assets of the Product;
+  (c) apply dynamic instrumentation, hooking (API hooking, inline hooking,
+  IAT/VMT hooking, LD_PRELOAD, DLL/SO/dylib injection), runtime bytecode rewriting
+  (bytecode weaving, Mixins, ASM, Harmony, Detours, Frida, or equivalents),
+  emulation, memory-inspecting sandboxes, or hypervisor monitoring to inspect or
+  probe the Product; or
+  (d) intercept, decrypt, spoof, inspect, or log network packets, RPC/IPC
+  messages, synchronization protocols, or internal event queues of the Product.
+
+4.4. Absolute Ban on Deobfuscation, Cryptanalysis, and TPM Circumvention.
+Licensee shall NOT:
+  (a) remove, disable, weaken, neutralize, bypass, spoof, emulate, substitute,
+  or compromise any TPM, obfuscation, encryption, packing, anti-debug,
+  anti-dump, anti-tamper, integrity verification, digital signature, license
+  check, canary trap, authentication, or binding mechanism;
+  (b) brute-force, recover, extract, or attack cryptographic keys, salts,
+  hashes, initialization vectors, token-generation algorithms, or lookup tables
+  of the Product;
+  (c) create, acquire for use against the Product, possess, advertise, sell,
+  publish, or distribute any tool, patch, crack, bypass, deobfuscation script,
+  dumper, exploit, or instruction designed or marketed to circumvent the
+  Product's TPMs (constituting an independent statutory violation under Article
+  11 WCT, Article 7 of Directive 2009/24/EC, Article 6 of Directive 2001/29/EC,
+  17 U.S.C. § 1201(a)(2) and § 1201(b), and equivalent laws worldwide); or
+  (d) intentionally trigger crashes, overflows, race conditions, side channels,
+  or faults to probe internal behavior or extract protected data.
+
+4.5. Absolute Ban on Modification, Patching, and Derivative Works. Licensee
+shall NOT modify, edit, patch, adapt, transform, repackage, optimize, compress,
+rebuild, merge with other code, translate into any language (including fan
+localizations altering Product files), port to other platforms or Base Game
+versions, backport, fork, "fix," update, alter parameters/balance/textures/
+configs outside an official in-game settings menu (if expressly provided by
+Licensor), or create any Derivative or Functionally Equivalent Work, add-on,
+plugin, sub-mod, compatibility patch, loader, or wrapper interfacing with
+undocumented internal interfaces of the Product.
+
+4.6. Absolute Ban on Removing or Altering RMI and Watermarks. Licensee shall NOT
+conceal, erase, strip, alter, falsify, obfuscate, relocate, or disable any RMI,
+copyright notice, license reference, build metadata, digital signature,
+steganographic mark, or forensic watermark, nor distribute or transmit any file
+or fragment of the Product whose RMI has been removed or altered.
+
+4.7. Absolute Ban on Indirect Acts and "Tainted Clean-Room" Doctrine. Licensee
+shall NOT:
+  (a) hire, commission, fund, coordinate, or encourage any third party,
+  freelancer, community, contractor, automated service, cloud sandbox, or online
+  decompiler to perform any Prohibited Act;
+  (b) upload the Product or any fragment thereof to any third-party analysis
+  service (including public or private cloud scanners, decompilers,
+  repositories, file hosts, collaborative IDEs, or AI platforms, except strictly
+  local antivirus scanning that neither stores nor transmits the Product to
+  third-party servers in accessible form); or
+  (c) use any information, structure, algorithm, logic, offset, signature, or
+  observation obtained directly or indirectly from a violation of this Section
+  to create an alternative or competing work, including via a purported
+  "clean-room" process or through uninformed third parties.
+
+4.8. Absolute Ban on Disclosure and Publication. Licensee shall NOT publish,
+transmit, display, sell, discuss with technical disclosures, or post publicly or
+privately (including on Discord, Telegram, GitHub, GitLab, Reddit, YouTube,
+forums, blogs, wikis, trackers, papers, or private group chats) any excerpt of
+source, decompiled, disassembled, or obfuscated code, pseudocode, dumps,
+listings, memory maps, extracted assets, internal algorithm descriptions, file
+formats, encryption keys, cracking/analysis tutorials, binary diffs between
+versions, or internal bug/vulnerability writeups without Licensor's prior
+written consent. (If a critical security vulnerability is inadvertently noticed,
+the sole permitted channel is a private confidential report to [LEGAL_EMAIL].)
+
+4.9. Ban on Internal Benchmarking and Tool Calibration. Licensee shall NOT use
+the Product to build, train, test, or calibrate competing products, protection
+systems, deobfuscators, decompilers, anti-cheats, or analyzers, nor publish
+instrumentation or technical profiling outputs revealing internal Product
+architecture.
+
+--------------------------------------------------------------------------------
+SECTION 5. TEXT AND DATA MINING (TDM) OPT-OUT AND AI PROHIBITION
+--------------------------------------------------------------------------------
+
+5.1. Express Reservation of Rights (Opt-Out). Pursuant to Article 4(3) of
+Directive (EU) 2019/790 (DSM Directive), Article 53(1)(c) of Regulation (EU)
+2024/1689 (EU AI Act), and equivalent provisions of any applicable national or
+international law worldwide, Licensor EXPRESSLY, UNAMBIGUOUSLY, AND FULLY
+RESERVES ALL RIGHTS and strictly prohibits all Text and Data Mining (TDM) with
+respect to the Product, all of its components, metadata, distribution pages, and
+outputs, whether for commercial or non-commercial purposes, in both legal and
+machine-readable form.
+
+5.2. Absolute Ban on AI Uploads, Scraping, and Model Training. Without
+Licensor's prior express written authorization, Licensee shall NOT:
+  (a) copy, scrape, crawl, index, tokenize, vectorize, extract, or incorporate
+  the Product (or any fragment thereof, including code, bytecode, assets,
+  textures, models, animations, audio, text, configs, screenshots of internal
+  resources, logs, dumps, or extracted structures) into any training,
+  validation, test, RAG, or evaluation dataset for artificial intelligence,
+  machine learning, or large language/multimodal models (LLM, VLM, diffusion,
+  audio, 3D, or code models);
+  (b) upload, paste, attach, or transmit any file, code, bytecode excerpt,
+  message, asset, or dump of the Product to any AI system (including online
+  chatbots, coding assistants, cloud or local AI decompilers, code generators,
+  semantic analysis tools, agentic frameworks, or refactoring engines), whether
+  for explanation, rewriting, deobfuscation, translation, vulnerability hunting,
+  or analysis; or
+  (c) use the Product for synthetic data generation, distillation, fine-tuning,
+  LoRA/adapter/weight/embedding creation, or mimicking the style, mechanics, or
+  structures of the Product via generative models.
+
+5.3. Tainted AI Outputs. Any code, asset, analysis, specification, or
+description generated by an AI system in violation of Section 5.2 is deemed an
+unlawful Derivative Work and must be immediately destroyed.
+
+--------------------------------------------------------------------------------
+SECTION 6. TRADE SECRETS AND PERPETUAL CONFIDENTIALITY
+--------------------------------------------------------------------------------
+
+6.1. Recognition of Secrecy. Licensee acknowledges and agrees that the
+Confidential Components possess independent actual and potential economic value
+from not being generally known or readily ascertainable, are guarded by
+reasonable technical and contractual measures, and constitute Licensor's
+protected Trade Secrets. Distribution of the Product in compiled, packed, or
+obfuscated form NEVER constitutes disclosure, publication, or dedication to the
+public domain of its source code, logic, architecture, or Confidential
+Components.
+
+6.2. Duty of Non-Disclosure and Perpetual Survival. If, through any technical
+fault, error, third-party act, accidental discovery, or narrowly authorized
+mandatory procedure under Section 7.2, Licensee gains access to any Confidential
+Component, Licensee shall:
+  (a) hold such information in strict confidence and use it for no purpose
+  whatsoever other than immediately ceasing access;
+  (b) not copy, retain, photograph, record, or disclose such information to any
+  third party;
+  (c) take all reasonable steps to prevent further unauthorized access or
+  leakage; and
+  (d) notify Licensor in writing immediately (no later than 24 hours after
+  discovery) at [LEGAL_EMAIL] and permanently destroy all affected data and
+  copies as directed by Licensor.
+
+The obligations of this Section survive PERPETUALLY (or for the maximum period
+permitted by applicable law), including after termination of this Agreement,
+until such information becomes lawfully public solely through Licensor's own
+authorized act (and not through any breach).
+
+6.3. No "Accidental Knowledge" Exception. Inadvertent exposure to any
+Confidential Component neither terminates its Trade Secret status nor grants
+Licensee any right to use, copy, or reproduce it.
+
+--------------------------------------------------------------------------------
+SECTION 7. STATUTORY EXCEPTIONS, WAIVER OF WAIVABLE RIGHTS, AND PROCEDURAL GATE
+--------------------------------------------------------------------------------
+
+7.1. Contractual Waiver of Waivable Exceptions. To the fullest extent permitted
+by applicable law (including freedom of contract and the "extra element"
+doctrine distinguishing contractual promises from statutory copyright claims),
+Licensee knowingly and voluntarily waives all waivable statutory exceptions and
+limitations to exclusive rights — including fair use, fair dealing, private or
+educational study, personal copying, adaptation, error correction, and
+unauthorized security testing — with respect to the Product and its Confidential
+Components.
+
+7.2. Strict Carve-Out and Mandatory Preconditions for Non-Waivable Mandatory
+Laws. Nothing in this Agreement is intended or shall be construed to override
+rights that, under DIRECT NON-WAIVABLE MANDATORY PROVISIONS of applicable law,
+cannot be excluded or restricted by contract (including, strictly if and to the
+extent mandatorily applicable to a specific Licensee: Articles 5(2)–(3), 6, and 8
+of Directive 2009/24/EC; 17 U.S.C. § 1201(f); and equivalent non-waivable
+statutory rules of an applicable jurisdiction). Whenever Licensee invokes any
+such non-waivable exception (including to achieve interoperability of an
+independently created computer program), ALL of the following cumulative
+conditions apply to the fullest extent permitted by that statute:
+  (a) Mandatory Prior Written Request (Procedural Gate): At least thirty (30)
+  calendar days before taking any minimally necessary step, Licensee must submit
+  a formal written request to Licensor at [LEGAL_EMAIL] identifying: (i) full
+  legal identity and contact details; (ii) proof of lawful acquisition of the
+  Product and Base Game; (iii) name, purpose, and legal status of the
+  independently created program; (iv) the exact, exhaustive list of interface
+  information required for interoperability; and (v) a substantiated explanation
+  of why such information is not readily available without intervention.
+  LICENSOR RESERVES THE RIGHT within that thirty-day period to supply the
+  minimally necessary interface specification directly under a non-disclosure
+  agreement (NDA), thereby eliminating any necessity for Licensee to inspect or
+  decompile the Product;
+  (b) Strict Necessity and Minimalism: Only the absolute minimum action on the
+  exact portions strictly indispensable to achieve interoperability is allowed;
+  inspecting, decompiling, or copying remaining code, gameplay logic, assets,
+  graphics, audio, or TPMs remains ABSOLUTELY PROHIBITED;
+  (c) Use and Disclosure Restrictions: Information lawfully obtained under a
+  mandatory exception shall NOT: (i) be used for any goal other than achieving
+  interoperability of the independently created program; (ii) be given to third
+  parties except strictly where necessary for interoperability of that program
+  under a prior written NDA; or (iii) be used for the development, production, or
+  marketing of a program substantially similar in expression to the Product, or
+  for any act infringing copyright or misappropriating Trade Secrets; and
+  (d) Burden of Proof: Licensee bears the full burden of proving compliance with
+  every statutory prerequisite and every condition of this Section 7.2.
+
+7.3. No Unauthorized Security Research / Bug Bounty. This Agreement does NOT
+constitute authorization, invitation, or consent for security research,
+penetration testing, fuzzing, vulnerability auditing, or TPM circumvention. Any
+such act without Licensor's separate prior written authorization constitutes
+unauthorized access, breach of contract, and a Prohibited Act.
+
+--------------------------------------------------------------------------------
+SECTION 8. PROHIBITION ON REDISTRIBUTION, MODPACKS, COMMERCIALIZATION, AND
+CLOUD HOSTING
+--------------------------------------------------------------------------------
+
+8.1. Complete Ban on Redistribution and Mirroring. Licensee shall NOT transfer,
+forward, upload, post, publish, mirror, duplicate, distribute, rent, lease,
+lend, sell, resell, sublicense, or otherwise make available the Product (in
+original, archived, unpacked, altered, or partial form) to any third party via
+any channel — including file hosts, mirrors, torrents, P2P networks, Discord or
+Telegram channels, GitHub/GitLab/Bitbucket, forums, cloud drives, launchers,
+third-party mod catalogs, LANs, removable media, or email. Sharing a hyperlink
+pointing solely to the Authorized Source is permitted.
+
+8.2. Ban on Modpacks and Repacks. Licensee shall NOT bundle or include the
+Product (or any file, asset, or fragment thereof) in any compilation, repack,
+client pack, modpack, installer, all-in-one archive, or automated downloader
+outside an Authorized Source without Licensor's separate prior written consent.
+
+8.3. Ban on Server Redistribution and Cloud Hosting. Licensee shall NOT push or
+serve Product files to game-server clients (including FastDL, automated server
+caches, resource-pack pushers, or auto-downloaders), nor offer the Product via
+SaaS, cloud gaming, remote desktop hosting, or commercial cybercafes without a
+separate written commercial license from Licensor.
+
+8.4. Ban on Commercial Exploitation. Licensee shall NOT directly or indirectly
+monetize the Product or access thereto, including sales, paid subscriptions
+(Patreon or equivalent paywalls), donation gates, sales of in-game perks or
+items relying on the Product, paid promotions, sponsored bundles, or corporate
+use, without Licensor's express written agreement. (Ordinary non-commercial
+gameplay screenshots and videos on public platforms are permitted solely
+provided they comply with Base Game rules, do not expose Product files or code,
+and do not defame Licensor, unless separately restricted by Licensor.)
+
+--------------------------------------------------------------------------------
+SECTION 9. TECHNICAL CONTROLS, INTEGRITY CHECKS, AND FORENSIC WATERMARKING
+--------------------------------------------------------------------------------
+
+9.1. Notice of Embedded TPMs and Integrity Guards. Licensee acknowledges and
+agrees that the Product may incorporate active and passive TPMs, including
+obfuscation, encryption, anti-debug and anti-tamper routines, digital-signature
+verification, hash checks, modified-environment detectors, and canary traps.
+Upon detecting tampered integrity, attachment of Prohibited Tools, or attempted
+TPM bypass, the Product may automatically suspend or terminate execution
+(without damaging unrelated operating-system files) or refuse to start.
+Licensor assumes zero liability for crashes, corrupted saves, or lockouts
+triggered by TPM enforcement resulting from Licensee's interference or
+Prohibited Tools present on Licensee's device.
+
+9.2. Forensic Watermarks and Leak Attribution. The Product may embed unique or
+batch-specific digital identifiers, invisible steganographic watermarks, and
+cryptographic build stamps enabling attribution of unauthorized copies, dumps,
+or modifications. Any attempt to detect, strip, average, overwrite, or obscure
+such markers constitutes willful RMI tampering and a Prohibited Act.
+
+9.3. Privacy and Data Protection. Any processing of personal or technical data
+(including optional license validation or integrity telemetry, if implemented in
+a given build) is conducted solely as disclosed in [PRIVACY_POLICY_URL] (if
+applicable) and in compliance with applicable data-protection laws (including
+the GDPR, Regulation (EU) 2016/679, where applicable). If this version of the
+Product transmits no telemetry, nothing in this Section creates covert consent
+to undisclosed personal-data collection.
+
+--------------------------------------------------------------------------------
+SECTION 10. AUTOMATIC TERMINATION AND POST-TERMINATION OBLIGATIONS
+--------------------------------------------------------------------------------
+
+10.1. Immediate Automatic Termination (Ipso Facto). This License remains in
+effect until terminated. It terminates AUTOMATICALLY, IMMEDIATELY, AND IN FULL,
+WITHOUT NOTICE, WARNING, OR CURE PERIOD, upon the occurrence of any of the
+following (whether committed by Licensee or an Affiliate):
+  (a) any breach of Sections 4, 5, 6, 7, or 8 (including any attempt or
+  preparation to commit a Prohibited Act);
+  (b) unauthorized possession or distribution of a copy obtained from outside an
+  Authorized Source;
+  (c) termination of lawful possession of the Base Game; or
+  (d) revocation by Licensor due to breach of any other material term, legal
+  requirement, or mandatory directive of the Base Game publisher.
+
+10.2. Post-Termination Legal Status. Upon termination, any continued retention,
+memory loading, execution, or use of the Product is wholly unauthorized and
+constitutes DIRECT WILLFUL COPYRIGHT INFRINGEMENT (not merely breach of
+contract), entitling Licensor to pursue all statutory, equitable, and criminal
+remedies.
+
+10.3. Mandatory Destruction. Within twenty-four (24) hours of termination (or
+Licensor's written demand), Licensee shall:
+  (a) permanently delete and destroy from all devices, drives, caches, backups,
+  and cloud accounts every copy of the Product (including fragments, archives,
+  dumps, Derivative Works, notes containing Confidential Components, and outputs
+  of Prohibited Acts);
+  (b) permanently remove all public and private uploads, repositories, links,
+  and shares containing the Product or Confidential Components; and
+  (c) upon Licensor's written request, deliver within five (5) business days a
+  signed written certification attesting to full compliance with this Section.
+
+10.4. Survival. Sections 1, 2, 4, 5, 6, 7, 8, 9.2, 10.2, 10.3, 10.4, 11, 12,
+13, and 14 survive termination of this Agreement perpetually (or for the longest
+period permitted by applicable law).
+
+--------------------------------------------------------------------------------
+SECTION 11. REMEDIES, INJUNCTIVE RELIEF, LIQUIDATED DAMAGES, AND INDEMNIFICATION
+--------------------------------------------------------------------------------
+
+11.1. Cumulative Remedies. All rights and remedies available to Licensor under
+this Agreement and applicable law are cumulative and not exclusive. Upon any
+breach or infringement, Licensor may pursue any or all of:
+  (a) immediate cessation of infringement and preparatory acts;
+  (b) full actual damages and lost profits, or at Licensor's election,
+  disgorgement of infringer's profits, or statutory damages (including under
+  17 U.S.C. § 504 and § 1203(c), measures under Directive 2004/48/EC, and
+  equivalent remedies under any applicable law worldwide);
+  (c) seizure, impoundment, and destruction without compensation of all
+  infringing copies, Derivative Works, dumps, carriers, and tools primarily
+  dedicated to infringement;
+  (d) mandatory takedown and access blocking through statutory notice procedures
+  (including DMCA Takedowns under 17 U.S.C. § 512, Notice-and-Action procedures
+  under the EU Digital Services Act (Regulation (EU) 2022/2065), and equivalent
+  global enforcement mechanisms); and
+  (e) court-ordered publication of the finding of infringement at the
+  infringer's expense, where available under law.
+
+11.2. Irreparable Harm and Injunctive Relief. Licensee expressly stipulates that
+any actual or threatened breach of Sections 4, 5, 6, 7, or 8 causes Licensor
+IRREPARABLE HARM for which monetary damages alone are inadequate. Accordingly,
+Licensor may immediately seek emergency temporary, preliminary, and permanent
+injunctive relief from any court of competent jurisdiction — including, where
+lawfully permitted, ex parte orders, asset-freezing injunctions, and
+evidence-preservation orders (e.g., Anton Piller / saisie-contrefacon) — and, to
+the maximum extent allowed by law, Licensee waives any requirement that Licensor
+post a bond or security and waives any objection regarding adequacy of legal
+remedies.
+
+11.3. Liquidated Damages (Reasonable Pre-Estimate of Harm). Because precise
+quantification of damage from decompilation, Trade Secret leakage, TPM bypass,
+AI ingestion, or unauthorized redistribution is inherently difficult and causes
+irreversible loss of control over the Product, to the fullest extent permitted
+by applicable law (and not as a penalty), Licensee agrees to pay Licensor as a
+reasonable pre-estimate of minimum harm (without limiting Licensor's right to
+recover proven excess damages or statutory damages):
+  (a) for each proven act of Reverse Engineering, TPM circumvention, RMI
+  removal, AI upload/training, or publication of decompiled code or internal
+  structures: [AMOUNT, e.g., USD 10,000 / EUR 10,000]; and
+  (b) for each proven act of unauthorized redistribution, modpack inclusion, or
+  commercial exploitation of the Product: [AMOUNT, e.g., USD 5,000 / EUR 5,000],
+  plus an additional [AMOUNT, e.g., USD 50 / EUR 50] per documented unauthorized
+  copy/download OR Licensee's gross revenue derived therefrom, whichever is
+  greater.
+(If any court deems any amount above excessive or unenforceable in a given
+jurisdiction, it shall be automatically reduced solely to the maximum legally
+enforceable amount without impairing any other right of Licensor.)
+
+11.4. Indemnification and Cost Recovery. Licensee shall indemnify, defend, and
+hold harmless Licensor, its authors, personnel, Affiliates, and licensors from
+and against all losses, liabilities, third-party claims (including claims by the
+Base Game publisher), fines, forensic investigation expenses, leak-tracing and
+attribution costs, incident containment expenses, court costs, and reasonable
+attorneys' fees arising out of or relating to any breach of this Agreement, any
+Prohibited Act, or any unauthorized use of the Product.
+
+11.5. Criminal and Administrative Enforcement Reserved. Nothing herein limits
+Licensor's right to refer willful copyright infringement, unlawful TPM
+circumvention, unauthorized access to protected computer systems, or Trade
+Secret theft to law-enforcement or regulatory authorities under applicable
+criminal and administrative statutes (including, where applicable, 17 U.S.C.
+§ 506, 17 U.S.C. § 1204, 18 U.S.C. § 1030 (CFAA) with respect to unauthorized
+circumvention of technical access barriers, 18 U.S.C. § 1832, and equivalent
+statutes of EU Member States and other jurisdictions).
+
+--------------------------------------------------------------------------------
+SECTION 12. DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY
+--------------------------------------------------------------------------------
+
+12.1. "AS IS" DISCLAIMER. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE
+PRODUCT IS PROVIDED STRICTLY "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS, AND
+LICENSOR DISCLAIMS ALL WARRANTIES OF ANY KIND — EXPRESS, IMPLIED, STATUTORY, OR
+OTHERWISE — INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, CONTINUOUS OR ERROR-FREE OPERATION, ABSENCE OF CONFLICTS
+WITH OTHER MODIFICATIONS OR BASE GAME UPDATES, SECURITY, COMPATIBILITY,
+ACCURACY, AND NON-INFRINGEMENT. THE ENTIRE RISK AS TO QUALITY, PERFORMANCE,
+SAVE-FILE INTEGRITY, AND RESULTS OF USING THE PRODUCT RESTS SOLELY WITH
+LICENSEE.
+
+12.2. EXCLUSION OF CONSEQUENTIAL DAMAGES. TO THE MAXIMUM EXTENT PERMITTED BY
+APPLICABLE LAW, IN NO EVENT SHALL LICENSOR, ITS AUTHORS, OR ITS AFFILIATES BE
+LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, PUNITIVE, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES — INCLUDING LOST PROFITS, LOST REVENUE, LOSS OR CORRUPTION
+OF SAVE FILES, CONFIGURATIONS, OR DATA, HARDWARE DAMAGE, BASE GAME ACCOUNT
+SUSPENSION OR BAN, REPUTATIONAL HARM, OR BUSINESS INTERRUPTION — ARISING OUT OF
+OR RELATING TO THE PRODUCT OR THIS AGREEMENT, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES.
+
+12.3. LIABILITY CAP. LICENSOR'S TOTAL CUMULATIVE LIABILITY FOR ALL CLAIMS
+RELATING TO THE PRODUCT OR THIS AGREEMENT, REGARDLESS OF LEGAL THEORY (CONTRACT,
+TORT, NEGLIGENCE, STRICT LIABILITY, OR OTHERWISE), SHALL NOT EXCEED [THE GREATER
+OF: THE AMOUNT ACTUALLY PAID BY LICENSEE TO LICENSOR FOR THE PRODUCT DURING THE
+TWELVE (12) MONTHS PRECEDING THE CLAIM, OR USD 10.00 / EUR 10.00 — OR ZERO (0),
+IF THE PRODUCT IS DISTRIBUTED FREE OF CHARGE].
+
+12.4. Mandatory Carve-Outs. Nothing in this Section excludes or limits liability
+that cannot lawfully be excluded or limited under mandatory applicable law
+(including death or personal injury caused by fault, fraud, willful misconduct,
+or non-waivable statutory consumer rights).
+
+--------------------------------------------------------------------------------
+SECTION 13. GOVERNING LAW, VENUE, AND PROCEDURAL TERMS
+--------------------------------------------------------------------------------
+
+13.1. Governing Law. This Agreement and all matters arising out of or relating
+to its formation, validity, interpretation, performance, breach, termination,
+and any non-contractual obligations connected herewith shall be governed by and
+construed in accordance with the substantive laws of [CHOOSE JURISDICTION, e.g.:
+the State of Delaware, USA / England and Wales / the Federal Republic of Germany
+/ the Netherlands], without regard to conflict-of-laws principles. The United
+Nations Convention on Contracts for the International Sale of Goods (CISG, 1980)
+is expressly excluded.
+
+13.2. Exclusive Venue and Global IP Enforcement. All disputes arising out of or
+relating to this Agreement shall be subject to the exclusive jurisdiction of the
+competent courts located in [CITY / COUNTY / COURT], except that:
+  (a) Licensor may, at its sole election, bring proceedings in ANY court of
+  competent jurisdiction in ANY country (including where Licensee resides,
+  conducts activity, holds assets, or hosts infringing content) to enforce
+  intellectual property rights, Trade Secrets, or obtain urgent injunctive or
+  provisional relief; and
+  (b) if Licensee qualifies as a consumer in a jurisdiction granting a
+  non-waivable right to sue or be sued in local courts or to invoke mandatory
+  consumer protections (including Regulation (EU) No 1215/2012 (Brussels Ia) and
+  equivalent mandatory laws), such mandatory protections apply strictly to the
+  minimum required extent without affecting the validity of any other term.
+
+13.3. Class Action and Jury Trial Waiver. To the maximum extent permitted by
+applicable law (including for disputes governed by U.S. law), all claims shall
+be resolved SOLELY ON AN INDIVIDUAL BASIS; the parties waive any right to
+participate in class, collective, consolidated, representative, or private
+attorney-general actions, and expressly waive the right to trial by jury.
+
+--------------------------------------------------------------------------------
+SECTION 14. GENERAL PROVISIONS
+--------------------------------------------------------------------------------
+
+14.1. Entire Agreement. This Agreement constitutes the entire, final, and
+exclusive agreement between the parties regarding the Product and supersedes all
+prior or contemporaneous oral or written communications, discussions, forum
+posts, descriptions, or promises. If any conflict arises between storefront
+descriptions or a README file and this Agreement, this Agreement prevails.
+
+14.2. Severability and Blue-Pencil Reformation. If any provision (or part
+thereof) of this Agreement is held invalid, void, illegal, or unenforceable in
+any jurisdiction, such invalidity shall not affect the remaining provisions or
+that provision's validity in any other jurisdiction. Any invalid or overbroad
+term shall be automatically narrowed or modified solely to the minimum extent
+necessary to make it enforceable while preserving Licensor's original intent and
+the MAXIMUM LEGALLY PERMISSIBLE PROTECTION for the Product.
+
+14.3. No Waiver. No failure, delay, indulgence, selective enforcement, or
+partial exercise by Licensor of any right or remedy (including prior tolerance
+of similar conduct by third parties) constitutes a waiver of that right or
+implied consent to future breaches. Any waiver is effective solely if executed
+in a separate signed writing by Licensor.
+
+14.4. Assignment. Licensee may not assign, transfer, pledge, encumber, or
+delegate this Agreement, the License, or any right or obligation hereunder
+(whether voluntarily, by merger, acquisition, change of control, insolvency, or
+operation of law); any purported transfer is null and void. Licensor may freely
+assign or transfer this Agreement in whole or in part without notice or consent
+to any Affiliate, successor, or acquirer of assets.
+
+14.5. Force Majeure. Licensor shall not be liable for any delay or failure to
+perform caused by events beyond its reasonable control (including infrastructure
+outages, Base Game changes, government orders, war, sanctions, network failures,
+or third-party cyberattacks).
+
+14.6. Amendments for Future Releases. Licensor may unilaterally revise this
+Agreement at any time by publishing an updated version at the Authorized Source
+with an updated effective date. Continued download, installation, update, or use
+of the Product after publication (or download of any new release) constitutes
+full acceptance of the revised terms; otherwise Licensee must cease use and
+delete all copies.
+
+14.7. Controlling Language. This Agreement is executed in the English language.
+Any translation is provided solely for convenience; in the event of any conflict,
+ambiguity, or discrepancy, the ENGLISH TEXT EXCLUSIVELY PREVAILS.
+
+14.8. Formal Notices. All formal legal notices, claims, and prior written
+requests under Section 7.2 must be sent in writing exclusively to [LEGAL_EMAIL]
+(and/or by registered mail to [MAILING_ADDRESS] with a copy to [LEGAL_EMAIL]).
+Informal messages via Discord, social media, direct messages, comment sections,
+or issue trackers are NOT valid legal notices and carry no legal effect.
+
+14.9. No Third-Party Beneficiaries. This Agreement creates no third-party
+beneficiary rights except for Licensor's Affiliates and licensors under Sections
+11 and 12, and the Base Game publisher solely for the carve-out in Section 2.3.
+
+14.10. Independent Parties. Nothing in this Agreement creates a partnership,
+joint venture, employment, agency, or franchise relationship between the
+parties.
+
+================================================================================
+END OF PROPRIETARY END-USER LICENSE AGREEMENT
+================================================================================
